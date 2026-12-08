@@ -56,6 +56,13 @@
         <button type="button" data-v="en" aria-pressed="false">English</button>
         <button type="button" data-v="he" aria-pressed="false">עברית</button>
       </div>
+      <span class="label">מהירות</span>
+      <div class="seg" id="speedSeg" role="group" aria-label="מהירות ההתאמה" aria-describedby="speedHint">
+        <button type="button" data-v="fast" aria-pressed="false">מהיר</button>
+        <button type="button" data-v="balanced" aria-pressed="true">מאוזן</button>
+        <button type="button" data-v="thorough" aria-pressed="false">יסודי</button>
+      </div>
+      <p class="hint" id="speedHint"></p>
       <label for="extra">הנחיות נוספות (לא חובה)</label>
       <input type="text" id="extra" placeholder="למשל: עמוד אחד בלבד">
     </section>
@@ -87,7 +94,7 @@
     </div>
     <p class="status" id="dlStatus" role="status"></p>
     <div class="stage">
-      <div id="thinking" class="thinking" hidden><span class="dot"></span><span id="thinkingText"></span></div>
+      <div id="thinking" class="thinking" hidden><span class="dot"></span><span id="thinkingText"></span><span class="elapsed" id="thinkingTime"></span></div>
       <div id="cvView"><p class="empty">כאן תופיע הגרסה המותאמת. מלא את שלושת השלבים ולחץ על הכפתור.</p></div>
       <div id="notesView" hidden><p class="empty">אחרי ההתאמה יופיעו כאן אחוז ההתאמה, הדרישות החסרות ומה שונה.</p></div>
     </div>
