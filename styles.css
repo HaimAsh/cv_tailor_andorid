@@ -73,6 +73,7 @@ textarea{resize:vertical;min-height:130px;line-height:1.5}
 .empty{color:var(--muted);text-align:center;padding:48px 12px;max-width:44ch;margin:0 auto}
 .thinking{display:flex;align-items:center;gap:10px;color:var(--muted);padding:8px 4px}
 .dot{width:9px;height:9px;border-radius:50%;background:var(--accent);animation:pulse 1.2s ease-in-out infinite;flex:none}
+.thinking .elapsed{margin-inline-start:auto;font-variant-numeric:tabular-nums;font-size:13.5px;flex:none}
 @keyframes pulse{50%{opacity:.25}}
 @media (prefers-reduced-motion: reduce){.dot{animation:none}}
 
